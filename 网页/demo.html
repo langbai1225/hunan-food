@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>自制网页</title>
+<style> *
+{
+    color: tomato;
+}
+.joke
+{
+    color: blue;
+}
+h1
+{
+    color: red;
+    font-family: "楷体";
+}
+.father
+{
+    color: green;
+    background-color: yellow;
+    display: block;
+    width: 800px;
+    height: 200px;
+    overflow: hidden;
+}
+.father >.son
+{
+    color: blue;
+    background-color: pink;
+    display: block;
+    width: 100px;
+    height: 100px;
+    float: right;
+}
+.father > .a
+{
+    color: blue;
+    background-color: red;
+    display: block;
+    width: 100px;
+    height: 100px;
+    float: left;
+}
+.father > .b
+{
+    color: blue;
+    background-color: green;
+    display: block;
+    width: 100px;
+    height: 100px;
+    float: left;
+}
+</style>
+</head>
+<body>
+    <a style="color: green;" href="https://www.douyin.com/jingxuan" target="_blank">点这里</a>
+    <h1>灭建国</h1>
+    <h2>灭大春</h2>
+    <h3>灭霸的奶奶灭贵芬</h3>
+    <h4>灭霸的爷爷灭国栋</h4>
+    <h6>灭霸的哥哥灭火器</h6>
+    <h4 class="joke">灭霸的弟弟灭火器</h4 class="joke">
+        <div>这是一个块级元素</div>
+        <span>这是一个行内元素</span>
+        <img  width="100" height="100" src="43c47aa11c1c6016ed99f35bbcf5489c.jpg" alt="图片加载失败">
+        <div class="father">
+            <div class="son">奇异博士的儿子</div>
+            <div class="a">奇异博士的女儿</div>
+            <div class="b">奇异博士的孙子</div>
+        </div>
+</body>
+</html>

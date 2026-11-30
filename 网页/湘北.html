@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>湘北美食</title>
+    <style>
+        body {
+            text-align: center; /* 整体内容居中 */
+            background-image: url("背景图片.jpg");
+        }
+        .food-wrap {
+            width: 800px;
+            margin: 0 auto; /* 外层容器居中 */
+        }
+        .food-item{
+            width: 350px;
+            border: 1px solid #ccc;
+            padding:10px;
+            margin:10px;
+            display: inline-block;
+            text-align: left; /* 卡片里面文字保持左看，好看 */
+        }
+        .food-item img{
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<script>
+    alert("欢迎来到湘北美食介绍页面！包含岳阳市、常德市的美食。");
+</script>
+<body>
+    <h1>湘北美食</h1>
+    <p>湘北地区的美食以鲜、香、辣为特点，融合了湖湘文化的独特风味。以下是一些代表性的湘北美食：</p>
+    <div class="food-wrap">
+        <h2>岳阳特色菜</h2>
+        <div class="food-item">
+            <img src="images/huitouyu.jpg" alt="回头鱼">
+            <h3>回头鱼</h3>
+            <p>洞庭湖特色鱼鲜，肉质细嫩，汤汁鲜醇，香辣入味。</p>
+        </div>
+        <div class="food-item">
+            <img src="images/yuxia.jpg" alt="小鱼小虾">
+            <h3>爆炒小鱼小虾</h3>
+            <p>洞庭小水产大火爆炒，锅气十足，是岳阳经典下饭菜。</p>
+        </div>
+
+        <h2>常德特色菜</h2>
+        <div class="food-item">
+            <img src="images/feichangbo.jpg" alt="石门肥肠钵">
+            <h3>石门肥肠钵</h3>
+            <p>常德招牌钵子菜，肥肠软糯香辣，土钵保温，越煮越香。</p>
+        </div>
+        <div class="food-item">
+            <img src="images/jiangbanya.jpg" alt="常德酱板鸭">
+            <h3>常德酱板鸭</h3>
+            <p>麻鸭酱制风干，酱香浓郁，麻辣紧实，是常德知名特产。</p>
+        </div>
+    </div>
+</body>
+</html>

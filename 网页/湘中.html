@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>湘中美食</title>
+    <style>
+        body {
+            text-align: center; /* 整体内容居中 */
+            background-image: url("背景图片.jpg");
+        }
+        .food-wrap {
+            width: 800px;
+            margin: 0 auto; /* 外层容器居中 */
+        }
+        .food-item{
+            width: 350px;
+            border: 1px solid #ccc;
+            padding:10px;
+            margin:10px;
+            display: inline-block;
+            text-align: left; /* 卡片里面文字保持左看，好看 */
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        }
+        .food-item img{
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<script>
+    alert("欢迎来到湘中美食介绍页面！包含娄底、邵阳、湘潭的美食。");
+</script>
+<body>
+    <h1>湘中美食</h1>
+    <p>湘中地区美食口味厚重，香辣浓郁，山珍土菜丰富，带着浓郁的梅山、宝庆乡土风味。以下是一些代表性的湘中美食：</p>
+    <div class="food-wrap">
+        <h2>娄底特色菜</h2>
+        <div class="food-item">
+            <img src="images/meishan_suorou.jpg" alt="梅山三合汤">
+            <h3>梅山三合汤</h3>
+            <p>新化招牌菜，牛肉、牛肚、牛血一锅煮，酸辣鲜香，是梅山风味代表。</p>
+        </div>
+        <div class="food-item">
+            <img src="images/xiangsuorou.jpg" alt="香酥肉">
+            <h3>新化白溪豆腐</h3>
+            <p>质地细嫩，豆香醇厚，可煎可煮，清淡又入味，是娄底传统特产。</p>
+        </div>
+
+        <h2>邵阳特色菜</h2>
+        <div class="food-item">
+            <img src="images/suanshuaoyangrou.jpg" alt="邵阳粉蒸肉">
+            <h3>邵阳猪血丸子</h3>
+            <p>猪血搭配豆腐、猪肉熏制而成，烟熏风味浓郁，蒸炒都很好吃。</p>
+        </div>
+        <div class="food-item">
+            <img src="images/baqing_laoya.jpg" alt="宝庆腊鸭">
+            <h3>宝庆丸子炒腊肉</h3>
+            <p>腊肉咸香紧实，搭配猪血丸子爆炒，烟熏风味十足，下饭神器。</p>
+        </div>
+
+        <h2>湘潭特色菜</h2>
+        <div class="food-item">
+            <img src="images/xiangtan_dongpo.jpg" alt="湘潭全家福">
+            <h3>毛氏红烧肉</h3>
+            <p>色泽红亮，肥而不腻，甜咸适口，是湘潭家喻户晓的经典名菜。</p>
+        </div>
+        <div class="food-item">
+            <img src="images/xiangtan_yu.jpg" alt="湘潭水煮活鱼">
+            <h3>湘潭全家福</h3>
+            <p>多种食材烩于一锅，食材丰富，汤汁鲜美，宴席上的经典大菜。</p>
+        </div>
+    </div>
+</body>
+</html>
